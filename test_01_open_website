@@ -1,0 +1,14 @@
+from selenium import webdriver
+import time
+
+driver = webdriver.Chrome()
+
+driver.maximize_window()
+
+driver.get("https://fitness-tracker-website-beta.vercel.app")
+
+print("PASS: Website Opened")
+
+time.sleep(5)
+
+driver.quit()
